@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nabd AI dark cinematic palette; accent defaults to Purple Luxe. -->
+    <color name="accent">#9333EA</color>
+    <color name="accent_bright">#C026D3</color>
+    <color name="accent_pressed">#7E22CE</color>
+
+    <color name="bg_light">#090710</color>
+    <color name="text_primary_light">#F8F6FF</color>
+    <color name="text_secondary_light">#B7ACD4</color>
+    <color name="divider_light">#332654</color>
+
+    <color name="card_dark">#1A132D</color>
+    <color name="card_dark_dim">#23193B</color>
+    <color name="hud_bg_bottom">#130E21</color>
+    <color name="hud_text_primary">#EAECEF</color>
+    <color name="hud_text_secondary">#DC8A95A5</color>
+    <color name="hud_text_tertiary">#8C8A95A5</color>
+    <color name="hud_input_text">#B48A95A5</color>
+    <color name="hud_divider">#2D8A95A5</color>
+    <color name="hud_border">#328A95A5</color>
+    <color name="hud_btn_bg">#14FFFFFF</color>
+    <color name="hud_btn_bg_hover">#28FFFFFF</color>
+    <color name="hud_btn_bg_pressed">#0CFFFFFF</color>
+
+    <color name="status_idle">#B4B4B4</color>
+    <color name="status_connecting">#FFC53D</color>
+    <color name="status_connected">#3DDC84</color>
+    <color name="status_error">#FF5C5C</color>
+</resources>
